@@ -4,7 +4,7 @@
     "target": "ES2020",                          /* Modern JS output */
     "lib": ["ES2020"],                            /* Built-in JS APIs to include */
     "module": "CommonJS",                         /* CommonJS for Node.js compatibility */
-    "types": ["node"],                            /* Node.js type definitions */
+    "types": ["node", "jest"],
 
     /* Paths */
     "rootDir": "src",                             /* Where TypeScript source files live */
@@ -19,7 +19,7 @@
     "skipLibCheck": true,                         /* Skip type checking of declaration files */
     "forceConsistentCasingInFileNames": true      /* Enforce consistent file name casing */
   },
-  "include": ["src"],                             /* Files to include */
+  "include": ["src", "__tests__"],                             /* Files to include */
   "exclude": ["node_modules", "dist"]             /* Files/folders to exclude */
 }
 

@@ -1,0 +1,225 @@
+<?xml version="1.0" ?>
+<!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
+<coverage lines-valid="107" lines-covered="101" line-rate="0.9439" branches-valid="60" branches-covered="45" branch-rate="0.75" timestamp="1754778554592" complexity="0" version="0.1">
+  <sources>
+    <source>C:\Users\c22051162\AppData\Local\dev\event-tracker\backend</source>
+  </sources>
+  <packages>
+    <package name="controllers" line-rate="0.9154000000000001" branch-rate="0.75">
+      <classes>
+        <class name="events.controller.ts" filename="src\controllers\events.controller.ts" line-rate="0.9154000000000001" branch-rate="0.75">
+          <methods>
+            <method name="(anonymous_0)" hits="3" signature="()V">
+              <lines>
+                <line number="6" hits="3"/>
+              </lines>
+            </method>
+            <method name="(anonymous_1)" hits="6" signature="()V">
+              <lines>
+                <line number="33" hits="6"/>
+              </lines>
+            </method>
+            <method name="(anonymous_2)" hits="2" signature="()V">
+              <lines>
+                <line number="64" hits="2"/>
+              </lines>
+            </method>
+            <method name="(anonymous_3)" hits="4" signature="()V">
+              <lines>
+                <line number="75" hits="4"/>
+              </lines>
+            </method>
+            <method name="(anonymous_4)" hits="3" signature="()V">
+              <lines>
+                <line number="98" hits="3"/>
+              </lines>
+            </method>
+            <method name="(anonymous_5)" hits="4" signature="()V">
+              <lines>
+                <line number="116" hits="4"/>
+              </lines>
+            </method>
+            <method name="(anonymous_6)" hits="1" signature="()V">
+              <lines>
+                <line number="123" hits="1"/>
+              </lines>
+            </method>
+            <method name="(anonymous_7)" hits="2" signature="()V">
+              <lines>
+                <line number="134" hits="2"/>
+              </lines>
+            </method>
+            <method name="(anonymous_8)" hits="0" signature="()V">
+              <lines>
+                <line number="148" hits="0"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="2" hits="6" branch="false"/>
+            <line number="6" hits="6" branch="false"/>
+            <line number="7" hits="3" branch="false"/>
+            <line number="8" hits="3" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="10" hits="3" branch="true" condition-coverage="100% (6/6)"/>
+            <line number="11" hits="1" branch="false"/>
+            <line number="13" hits="2" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="15" hits="1" branch="false"/>
+            <line number="26" hits="1" branch="false"/>
+            <line number="28" hits="0" branch="true" condition-coverage="0% (0/2)"/>
+            <line number="33" hits="6" branch="false"/>
+            <line number="34" hits="6" branch="false"/>
+            <line number="35" hits="6" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="36" hits="6" branch="false"/>
+            <line number="38" hits="6" branch="false"/>
+            <line number="40" hits="6" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="42" hits="6" branch="true" condition-coverage="100% (4/4)"/>
+            <line number="43" hits="3" branch="false"/>
+            <line number="44" hits="3" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="45" hits="3" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="48" hits="6" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="49" hits="1" branch="false"/>
+            <line number="56" hits="6" branch="false"/>
+            <line number="57" hits="6" branch="false"/>
+            <line number="59" hits="0" branch="true" condition-coverage="0% (0/2)"/>
+            <line number="64" hits="6" branch="false"/>
+            <line number="65" hits="2" branch="false"/>
+            <line number="66" hits="2" branch="false"/>
+            <line number="67" hits="1" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="68" hits="0" branch="false"/>
+            <line number="70" hits="1" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="75" hits="6" branch="false"/>
+            <line number="76" hits="4" branch="false"/>
+            <line number="77" hits="4" branch="false"/>
+            <line number="78" hits="4" branch="false"/>
+            <line number="79" hits="3" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="81" hits="2" branch="true" condition-coverage="100% (4/4)"/>
+            <line number="82" hits="1" branch="false"/>
+            <line number="85" hits="1" branch="false"/>
+            <line number="91" hits="1" branch="false"/>
+            <line number="93" hits="1" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="98" hits="6" branch="false"/>
+            <line number="99" hits="3" branch="false"/>
+            <line number="100" hits="3" branch="false"/>
+            <line number="101" hits="3" branch="false"/>
+            <line number="102" hits="2" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="104" hits="2" branch="true" condition-coverage="100% (4/4)"/>
+            <line number="105" hits="1" branch="false"/>
+            <line number="108" hits="1" branch="false"/>
+            <line number="109" hits="1" branch="false"/>
+            <line number="111" hits="1" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="116" hits="6" branch="false"/>
+            <line number="117" hits="4" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="119" hits="4" branch="false"/>
+            <line number="120" hits="4" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="123" hits="3" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="124" hits="1" branch="false"/>
+            <line number="127" hits="2" branch="false"/>
+            <line number="128" hits="2" branch="false"/>
+            <line number="130" hits="2" branch="false"/>
+            <line number="134" hits="6" branch="false"/>
+            <line number="135" hits="2" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="137" hits="2" branch="false"/>
+            <line number="138" hits="2" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="141" hits="1" branch="false"/>
+            <line number="142" hits="1" branch="false"/>
+            <line number="144" hits="1" branch="false"/>
+            <line number="148" hits="6" branch="false"/>
+            <line number="149" hits="0" branch="true" condition-coverage="0% (0/2)"/>
+            <line number="151" hits="0" branch="false"/>
+            <line number="152" hits="0" branch="false"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="models" line-rate="1" branch-rate="1">
+      <classes>
+        <class name="Event.ts" filename="src\models\Event.ts" line-rate="1" branch-rate="1">
+          <methods>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="3" hits="6" branch="false"/>
+            <line number="15" hits="6" branch="false"/>
+            <line number="18" hits="6" branch="false"/>
+          </lines>
+        </class>
+        <class name="User.ts" filename="src\models\User.ts" line-rate="1" branch-rate="1">
+          <methods>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="3" hits="6" branch="false"/>
+            <line number="12" hits="6" branch="false"/>
+            <line number="15" hits="6" branch="false"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="routes" line-rate="1" branch-rate="1">
+      <classes>
+        <class name="auth.routes.ts" filename="src\routes\auth.routes.ts" line-rate="1" branch-rate="1">
+          <methods>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="2" hits="6" branch="false"/>
+            <line number="4" hits="6" branch="false"/>
+            <line number="6" hits="6" branch="false"/>
+            <line number="7" hits="6" branch="false"/>
+          </lines>
+        </class>
+        <class name="events.routes.ts" filename="src\routes\events.routes.ts" line-rate="1" branch-rate="1">
+          <methods>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="2" hits="6" branch="false"/>
+            <line number="12" hits="6" branch="false"/>
+            <line number="14" hits="6" branch="false"/>
+            <line number="17" hits="6" branch="false"/>
+            <line number="18" hits="6" branch="false"/>
+            <line number="21" hits="6" branch="false"/>
+            <line number="22" hits="6" branch="false"/>
+            <line number="23" hits="6" branch="false"/>
+            <line number="26" hits="6" branch="false"/>
+            <line number="27" hits="6" branch="false"/>
+            <line number="28" hits="6" branch="false"/>
+          </lines>
+        </class>
+        <class name="health.ts" filename="src\routes\health.ts" line-rate="1" branch-rate="1">
+          <methods>
+            <method name="(anonymous_0)" hits="1" signature="()V">
+              <lines>
+                <line number="4" hits="1"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="2" hits="6" branch="false"/>
+            <line number="4" hits="6" branch="false"/>
+            <line number="5" hits="1" branch="false"/>
+          </lines>
+        </class>
+        <class name="me.routes.ts" filename="src\routes\me.routes.ts" line-rate="1" branch-rate="1">
+          <methods>
+            <method name="(anonymous_0)" hits="1" signature="()V">
+              <lines>
+                <line number="8" hits="1"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="1" hits="6" branch="false"/>
+            <line number="2" hits="6" branch="false"/>
+            <line number="3" hits="6" branch="false"/>
+            <line number="5" hits="6" branch="false"/>
+            <line number="8" hits="6" branch="false"/>
+            <line number="9" hits="1" branch="false"/>
+            <line number="12" hits="1" branch="false"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>

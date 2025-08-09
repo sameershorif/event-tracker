@@ -119,12 +119,12 @@ export const attendEvent = async (req: AuthRequest, res: Response) => {
     const event = await Event.findById(req.params.id).exec();
     if (!event) return res.status(404).json({ message: 'Event not found' });
 
-    if (!event.attendees) event.attendees = [];
-    if (event.attendees.includes(req.userId as any)) {
+    // Avoid duplicates using ObjectId.equals
+    if (event.attendees.some(id => id.equals(req.userId as any))) {
         return res.status(400).json({ message: 'Already attending' });
     }
 
-    event.attendees.push(req.userId as any);
+    event.attendees.push(req.userId as any); // keeps Mongoose array type
     await event.save();
 
     return res.json({ message: 'Joined event', event });
@@ -137,9 +137,8 @@ export const unattendEvent = async (req: AuthRequest, res: Response) => {
     const event = await Event.findById(req.params.id).exec();
     if (!event) return res.status(404).json({ message: 'Event not found' });
 
-    event.attendees = event.attendees.filter(
-        id => id.toString() !== req.userId
-    );
+    // Use Mongoose array 'pull' to remove by id while preserving type
+    event.attendees.pull(req.userId as any);
     await event.save();
 
     return res.json({ message: 'Left event', event });
