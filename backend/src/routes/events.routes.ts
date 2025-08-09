@@ -1,10 +1,28 @@
 import { Router } from 'express';
-import { createEvent, listEvents, getEvent, updateEvent, deleteEvent } from '../controllers/events.controller';
+import {
+    createEvent,
+    listEvents,
+    getEvent,
+    updateEvent,
+    deleteEvent,
+    attendEvent,
+    unattendEvent,
+    listMyEvents
+} from '../controllers/events.controller';
+import { authMiddleware } from '../middleware/auth';
 
 export const eventsRouter = Router();
 
+// Public routes
 eventsRouter.get('/', listEvents);
 eventsRouter.get('/:id', getEvent);
-eventsRouter.post('/', createEvent);       // add auth middleware in Step 6
-eventsRouter.patch('/:id', updateEvent);   // auth + owner check in Step 6
-eventsRouter.delete('/:id', deleteEvent);  // auth + owner check in Step 6
+
+// Protected CRUD routes
+eventsRouter.post('/', authMiddleware, createEvent);
+eventsRouter.patch('/:id', authMiddleware, updateEvent);
+eventsRouter.delete('/:id', authMiddleware, deleteEvent);
+
+// RSVP routes (must be after /:id to avoid route conflicts with /me/attending)
+eventsRouter.post('/:id/attend', authMiddleware, attendEvent);
+eventsRouter.post('/:id/unattend', authMiddleware, unattendEvent);
+eventsRouter.get('/me/attending', authMiddleware, listMyEvents);
