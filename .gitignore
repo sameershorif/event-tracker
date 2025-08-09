@@ -18,11 +18,9 @@ build/
 # =========================
 # Logs
 # =========================
-logs
+logs/
 *.log
 *.log.*
-log/
-pids
 *.pid
 *.seed
 *.pid.lock
@@ -30,12 +28,9 @@ pids
 # =========================
 # Environment Variables
 # =========================
-.env
-.env.local
-.env.development
-.env.production
-/backend/.env
-/frontend/.env
+# Ignore ALL .env files anywhere
+*.env
+*.env.*
 
 # =========================
 # Editor / IDE

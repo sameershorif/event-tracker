@@ -9,7 +9,7 @@ const EventSchema = new Schema({
     latitude: Number,
     longitude: Number,
     creatorId: { type: Types.ObjectId, ref: 'User' },
-    attendees: [{ type: Types.ObjectId, ref: 'User' }]
+    attendees: [{ type: Types.ObjectId, ref: 'User', default: [] }]
 }, { timestamps: true });
 
 EventSchema.index({ category: 1, dateTime: 1 });
