@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import api from '@/services/api'
+import { downloadEventsCSV, type EventDTO } from "@/utils/exportCsv";
 
 type Event = {
     _id: string
@@ -41,6 +42,12 @@ export default function MyAttending() {
     return (
         <div className="space-y-4">
             <div className="flex items-end justify-between">
+                <button
+                    className="btn"
+                    onClick={() => downloadEventsCSV("my-attending.csv", events)}
+                >
+                    Export CSV
+                </button>
                 <h2 className="text-2xl font-bold text-brand-600 mb-6">I’m Attending</h2>
                 <Link to="/" className="btn btn-ghost">Browse events</Link>
             </div>
