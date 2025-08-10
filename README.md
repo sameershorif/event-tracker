@@ -156,6 +156,16 @@ frontend:test:
 ```
 
 ---
+## Architecture (C4)
+
+- **Context**: [/docs/architecture/context.png](docs/architecture/context.png)
+- **Containers**: [/docs/architecture/container.png](docs/architecture/container.png)
+- **Components (Backend)**: [/docs/architecture/component.png](docs/architecture/component.png)
+
+These diagrams follow the C4 model and reflect the implemented system (React + Vite frontend, Node/Express API, MongoDB via Mongoose, JWT auth, GitLab CI/CD).
+
+
+
 
 ## 📎 Useful Links
 - [React Docs](https://react.dev/)
