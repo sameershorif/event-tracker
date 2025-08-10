@@ -1,0 +1,38 @@
+stages:
+  - test
+
+backend:test:
+  image: node:20
+  stage: test
+  tags: [general-docker]   # or use [comsc-ci]
+  script:
+    - cd backend
+    - npm ci
+    - npm test -- --coverage --ci --runInBand
+  artifacts:
+    when: always
+    paths:
+      - backend/coverage/
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: backend/coverage/cobertura-coverage.xml
+  coverage: '/All files[^|]*\|[^|]*\s+([\d.]+)%/'
+
+frontend:test:
+  image: node:20
+  stage: test
+  tags: [general-docker]   # or use [comsc-ci]
+  script:
+    - cd frontend
+    - npm ci
+    - npm run test:coverage -- --run
+  artifacts:
+    when: always
+    paths:
+      - frontend/coverage/
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: frontend/coverage/cobertura-coverage.xml
+  coverage: '/All files[^|]*\|[^|]*\s+([\d.]+)%/'

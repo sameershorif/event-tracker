@@ -10,7 +10,7 @@ export default defineConfig({
     environment: 'jsdom', // browser-like env
     setupFiles: './src/test/setup.ts',
     coverage: {
-      reporter: ['text', 'json', 'html'],
+      reporter: ['text', 'json', 'html', 'lcov', 'cobertura'],
     },
   } satisfies VitestUserConfig['test'],
 })
