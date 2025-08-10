@@ -16,7 +16,7 @@ vi.mock('@/services/api', () => ({
     },
 }));
 
-import Home from '../pages/home';
+import Home from '../pages/Home';
 
 describe('Home page', () => {
     it('renders event names from API', async () => {
