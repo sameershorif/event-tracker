@@ -1,41 +1,34 @@
-stages: [test]
-
-default:
-  image: node:20
-  cache:
-    policy: pull-push
-    paths:
-      - backend/node_modules/
-      - frontend/node_modules/
+stages:
+  - test
 
 backend:test:
   stage: test
+  tags:
+    - general-docker
   script:
     - cd backend
     - npm ci
     - npm test -- --coverage --ci
   artifacts:
     when: always
-    reports:
-      coverage_report:
-        coverage_format: cobertura
-        path: backend/coverage/cobertura-coverage.xml
     paths:
-      - backend/coverage/
-  coverage: '/All files[^|]*\|[^|]*\s+([\d.]+)%/'
+      - backend/coverage
+    reports:
+      junit: backend/junit.xml
+      cobertura: backend/coverage/cobertura-coverage.xml
 
 frontend:test:
   stage: test
+  tags:
+    - general-docker
   script:
     - cd frontend
     - npm ci
     - npm run test:coverage -- --run
   artifacts:
     when: always
-    reports:
-      coverage_report:
-        coverage_format: cobertura
-        path: frontend/coverage/cobertura-coverage.xml
     paths:
-      - frontend/coverage/
-  coverage: '/All files[^|]*\|[^|]*\s+([\d.]+)%/'
+      - frontend/coverage
+    reports:
+      junit: frontend/junit.xml
+      cobertura: frontend/coverage/cobertura-coverage.xml
